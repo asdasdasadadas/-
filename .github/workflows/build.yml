@@ -15,9 +15,10 @@ jobs:
         with:
           gradle-version: current
       - run: gradle build --no-daemon
+        working-directory: magnus-chess
       - uses: actions/upload-artifact@v4
         with:
           name: magnus-chess-jar
           path: |
-            build/libs/*.jar
-            !build/libs/*-sources.jar
+            magnus-chess/build/libs/*.jar
+            !magnus-chess/build/libs/*-sources.jar
