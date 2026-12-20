@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "magnuschess",
+  "version": "${version}",
+  "name": "Magnus Chess",
+  "description": "Шахматы и житель Магнус. Играйте в шахматы с жителями!",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.magnuschess.MagnusChess"],
+    "client": ["com.magnuschess.client.MagnusChessClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["PBP", "BWB", "PBP"],
+  "key": {
+    "P": "#minecraft:planks",
+    "B": "minecraft:black_dye",
+    "W": "minecraft:white_dye"
+  },
+  "result": { "id": "magnuschess:chess_set", "count": 1 }
+}
